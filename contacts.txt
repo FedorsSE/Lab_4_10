@@ -1,2 +1,3 @@
 Contact page: email@example.com
 Phone: +123456789
+Address: Some Street, 123
